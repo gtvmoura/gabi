@@ -17,9 +17,29 @@
   ],
   "acidentes": [
    {
+    "key": "Medial articular surfaces of scaphoid bone",
+    "pt": "Faces articulares mediais do escafoide",
+    "nota": "Uma pequena faceta para o semilunar, unida a ele pelo ligamento escafossemilunar, e uma faceta côncava que recebe a cabeça do capitato. A ruptura do ligamento escafossemilunar é a instabilidade do carpo mais frequente."
+   },
+   {
+    "key": "Proximal pole of scaphoid bone",
+    "pt": "Polo proximal do escafoide",
+    "nota": "Extremidade proximal, quase toda coberta de cartilagem. Recebe sangue de forma retrógrada, a partir de ramos da artéria radial que entram pela parte distal; por isso, após fratura do colo, está sujeito à pseudoartrose e à necrose avascular."
+   },
+   {
+    "key": "Radial articular surface of scaphoid bone",
+    "pt": "Face articular para o rádio (escafoide)",
+    "nota": "Face proximal, convexa, que se articula com a fossa do escafoide na face articular carpal do rádio (articulação radiocarpal)."
+   },
+   {
     "key": "Tubercle of scaphoid bone",
     "pt": "Tubérculo do escafoide",
     "nota": "Saliência palmar do polo distal. Palpável na base da eminência tenar, junto à prega distal do punho, logo lateral ao tendão do flexor radial do carpo; fica mais saliente no desvio radial. Dá fixação ao retináculo dos músculos flexores e a fibras do abdutor curto do polegar."
+   },
+   {
+    "key": "Waist of scaphoid bone",
+    "pt": "Colo (cintura) do escafoide",
+    "nota": "Parte estreitada entre os polos proximal e distal; é o local mais comum das fraturas do escafoide, em geral por queda sobre a mão espalmada com o punho em extensão. A dor à palpação da tabaqueira anatômica sugere a lesão, mesmo com radiografia inicial normal."
    }
   ],
   "palpacao": "Dorsalmente, o escafoide forma o assoalho da tabaqueira anatômica, entre os tendões do extensor longo do polegar (medial) e do abdutor longo e extensor curto do polegar (lateral), logo distal ao processo estiloide do rádio; o desvio ulnar do punho empurra o osso para fora de baixo do rádio e facilita a palpação. Na palma, palpe o tubérculo na base da eminência tenar. Dor à palpação na tabaqueira anatômica, no tubérculo ou à compressão axial do polegar após uma queda sugere fratura.",
@@ -37,6 +57,28 @@
    "Com o escafoide (lateralmente)",
    "Com o piramidal (medialmente)",
    "Mediocarpal — com o capitato e, muitas vezes, com o hamato (distalmente)"
+  ],
+  "acidentes": [
+   {
+    "key": "Distal articular surface of lunate bone",
+    "pt": "Face articular distal do semilunar",
+    "nota": "Côncava; recebe a cabeça do capitato (articulação mediocarpal) e, com frequência, uma pequena parte do hamato."
+   },
+   {
+    "key": "Lateral and medial articular surfaces of lunate bone",
+    "pt": "Faces articulares lateral e medial do semilunar",
+    "nota": "Articulam-se com o escafoide e com o piramidal, aos quais o semilunar se prende pelos ligamentos escafossemilunar e semilunopiramidal; como não recebe tendões, sua posição depende desses ligamentos."
+   },
+   {
+    "key": "Palmar surface of lunate bone",
+    "pt": "Face palmar do semilunar",
+    "nota": "Mais larga que a dorsal, o que favorece o deslocamento do osso em direção palmar nas luxações do semilunar e perissemilunares; o osso deslocado pode comprimir o nervo mediano no túnel do carpo."
+   },
+   {
+    "key": "Proximal articular surface of lunate bone",
+    "pt": "Face articular proximal do semilunar",
+    "nota": "Convexa; articula-se com a fossa do semilunar do rádio e, medialmente, com o disco articular do complexo da fibrocartilagem triangular (articulação radiocarpal)."
+   }
   ],
   "palpacao": "No dorso do punho, localize o tubérculo dorsal do rádio (de Lister) e deslize o dedo distalmente e um pouco para o lado ulnar: há uma depressão em linha com o 3º metacarpal. Ao fletir passivamente o punho, o semilunar torna-se saliente sob o dedo; em extensão, ele desaparece sob o rádio. O capitato fica imediatamente distal.",
   "clinica": "Na queda com o punho em hiperextensão, o semilunar pode luxar em direção palmar, para dentro do túnel do carpo, comprimindo o nervo mediano (parestesia nos três dedos e meio radiais). Na luxação perissemilunar, o semilunar mantém-se alinhado com o rádio e o restante do carpo desloca-se dorsalmente.\n\nA doença de Kienböck é a necrose avascular do semilunar, associada a microtraumas repetidos e a uma ulna relativamente curta; causa dor dorsal central, rigidez e perda de força de preensão. O semilunar é ainda a peça-chave das instabilidades do carpo que se seguem às lesões ligamentares."
@@ -82,6 +124,21 @@
   ],
   "acidentes": [
    {
+    "key": "Distal articular surface of trapezium bone",
+    "pt": "Face articular selar do trapézio",
+    "nota": "Face distal em forma de sela que se articula com a base do 1º metacarpal (articulação carpometacarpal do polegar), permitindo flexão, extensão, abdução, adução e oposição. É a sede da rizartrose (osteoartrite da base do polegar)."
+   },
+   {
+    "key": "Groove for tendon of flexor carpi radialis",
+    "pt": "Sulco do tendão do músculo flexor radial do carpo",
+    "nota": "Sulco na face palmar, medial ao tubérculo do trapézio, por onde o tendão do flexor radial do carpo segue até a base do 2º metacarpal, fora do túnel do carpo."
+   },
+   {
+    "key": "Proximal articular surface of trapezium bone",
+    "pt": "Face articular proximal do trapézio",
+    "nota": "Levemente côncava; articula-se com o polo distal do escafoide. Com o trapezoide forma a articulação escafotrapeziotrapezoidal, também sujeita à osteoartrite."
+   },
+   {
     "key": "Tubercle of trapezium bone",
     "pt": "Tubérculo do trapézio",
     "nota": "Crista palmar que dá fixação ao retináculo dos músculos flexores e a músculos tenares (oponente do polegar, abdutor curto e flexor curto do polegar). Medialmente a ele há um sulco por onde passa o tendão do flexor radial do carpo. Palpável logo distal ao tubérculo do escafoide."
@@ -120,6 +177,28 @@
    "Com o hamato (medialmente)",
    "Carpometacarpais — com a base do 3º metacarpal, principalmente, e com as do 2º e do 4º"
   ],
+  "acidentes": [
+   {
+    "key": "Distal articular surface of capitate bone",
+    "pt": "Face articular distal do capitato",
+    "nota": "Articula-se principalmente com a base do 3º metacarpal e, por facetas menores, com as do 2º e do 4º. Essas articulações carpometacarpais são quase imóveis e formam, com o capitato, a parte central rígida da mão."
+   },
+   {
+    "key": "Dorsal surface of capitate bone",
+    "pt": "Face dorsal do capitato",
+    "nota": "Palpável no dorso do punho, alinhada com o 3º metacarpal, na pequena depressão logo proximal à base desse osso; o semilunar fica imediatamente proximal a ela."
+   },
+   {
+    "key": "Head of capitate bone",
+    "pt": "Cabeça do capitato",
+    "nota": "Extremidade proximal arredondada que se encaixa na concavidade formada pelo escafoide e pelo semilunar (articulação mediocarpal). O capitato é o maior osso do carpo, e os eixos dos movimentos do punho passam por sua cabeça."
+   },
+   {
+    "key": "Palmar surface of capitate bone",
+    "pt": "Face palmar do capitato",
+    "nota": "Forma parte do assoalho do túnel do carpo; origem de fibras da cabeça oblíqua do músculo adutor do polegar."
+   }
+  ],
   "palpacao": "No dorso da mão, siga o 3º metacarpal até a base; logo proximal a ela está o capitato e, proximal a este, a depressão que corresponde ao semilunar (com o punho em posição neutra).",
   "clinica": "O eixo dos movimentos do punho passa aproximadamente pela cabeça do capitato, o que faz dele uma referência para a goniometria (o eixo do goniômetro é posicionado sobre ele no dorso do punho para os desvios radial e ulnar). As fraturas são incomuns e podem acompanhar a fratura do escafoide; a cabeça tem irrigação retrógrada e pode sofrer necrose."
  },
@@ -141,9 +220,24 @@
   ],
   "acidentes": [
    {
+    "key": "Capitate articular surface of hamate bone",
+    "pt": "Face articular para o capitato (hamato)",
+    "nota": "Articula-se com o capitato, ao qual o hamato se une por ligamentos fortes."
+   },
+   {
+    "key": "Distal articular surface of hamate bone",
+    "pt": "Face articular distal do hamato",
+    "nota": "Tem duas facetas, para as bases do 4º e do 5º metacarpais. Essas articulações carpometacarpais, sobretudo a do 5º, são mais móveis que as do 2º e do 3º, o que permite o arqueamento da palma na preensão."
+   },
+   {
     "key": "Hook of hamate bone",
     "pt": "Hâmulo do hamato",
     "nota": "Gancho palmar que dá fixação ao retináculo dos músculos flexores e origem ao flexor curto e ao oponente do dedo mínimo. Forma a parede lateral do canal ulnar (de Guyon) e a parede medial do túnel do carpo. Palpável profundamente na eminência hipotenar, cerca de 2 cm distal e lateral ao pisiforme, em direção à base do indicador; a palpação é normalmente sensível porque o nervo ulnar passa ao lado."
+   },
+   {
+    "key": "Triquetral articular surface of hamate bone",
+    "pt": "Face articular para o piramidal (hamato)",
+    "nota": "Superfície alongada, proximal e medial, que se articula com o piramidal; a extremidade proximal do hamato muitas vezes toca também o semilunar."
    }
   ],
   "palpacao": "Coloque a articulação interfalângica do seu polegar sobre o pisiforme do paciente, com a ponta apontando para a primeira comissura (entre polegar e indicador): a polpa do polegar cai sobre o hâmulo, que é sentido com pressão firme.",
@@ -158,6 +252,28 @@
   "articulacoes": [
    "Carpometacarpal do polegar — base com o trapézio (sinovial selar)",
    "Metacarpofalângica do polegar — cabeça com a falange proximal; na face palmar há dois ossos sesamoides"
+  ],
+  "acidentes": [
+   {
+    "key": "Base of first metacarpal bone",
+    "pt": "Base do 1º metacarpal",
+    "nota": "Face articular em sela que se articula com o trapézio (carpometacarpal do polegar). No lado lateral da base insere-se o abdutor longo do polegar. A fratura-luxação intra-articular da base é a fratura de Bennett, em que o fragmento distal é deslocado pela tração desse músculo."
+   },
+   {
+    "key": "Body of first metacarpal bone",
+    "pt": "Corpo do 1º metacarpal",
+    "nota": "Mais curto e largo que os outros metacarpais. Na margem lateral insere-se o oponente do polegar; da face medial origina-se a cabeça lateral do primeiro interósseo dorsal."
+   },
+   {
+    "key": "Head of first metacarpal bone",
+    "pt": "Cabeça do 1º metacarpal",
+    "nota": "Articula-se com a falange proximal do polegar (metacarpofalângica). No seu lado medial fixa-se o ligamento colateral ulnar, cuja lesão é o polegar do esquiador."
+   },
+   {
+    "key": "Sesamoid bones of thumb",
+    "pt": "Ossos sesamoides do polegar",
+    "nota": "Dois pequenos ossos na face palmar da articulação metacarpofalângica do polegar, sobre a cabeça do 1º metacarpal; ficam nos tendões do flexor curto do polegar (lateral) e do adutor do polegar (medial)."
+   }
   ],
   "clinica": "Na base insere-se o abdutor longo do polegar; na margem lateral do corpo, o oponente do polegar; da margem medial origina-se parte do 1º interósseo dorsal. A fratura de Bennett é uma fratura-luxação intra-articular da base: um pequeno fragmento medial permanece preso ao trapézio enquanto o restante do metacarpal é tracionado proximal e lateralmente pelo abdutor longo do polegar. A fratura de Rolando é a forma cominutiva. Ambas comprometem a pinça e a oposição se a superfície articular não for restaurada."
  },
@@ -232,6 +348,28 @@
    "Carpometacarpal — base com o hamato",
    "Intermetacarpal — com a base do 4º metacarpal",
    "Metacarpofalângica — cabeça com a falange proximal do dedo mínimo"
+  ],
+  "acidentes": [
+   {
+    "key": "Base of fifth metacarpal bone",
+    "pt": "Base do 5º metacarpal",
+    "nota": "Articula-se com o hamato e com a base do 4º metacarpal. No tubérculo do lado medial insere-se o extensor ulnar do carpo; o flexor ulnar do carpo chega a ela pelo ligamento pisometacarpal."
+   },
+   {
+    "key": "Body of fifth metacarpal bone",
+    "pt": "Corpo do 5º metacarpal",
+    "nota": "Na margem medial insere-se o oponente do dedo mínimo; da face lateral originam-se o 4º interósseo dorsal (junto com o 4º metacarpal) e o último interósseo palmar."
+   },
+   {
+    "key": "Head of fifth metacarpal bone",
+    "pt": "Cabeça do 5º metacarpal",
+    "nota": "Articula-se com a falange proximal do dedo mínimo e forma o nó desse dedo com a mão fechada."
+   },
+   {
+    "key": "Neck of fifth metacarpal bone",
+    "pt": "Colo do 5º metacarpal",
+    "nota": "Segmento estreito logo proximal à cabeça; é o local da fratura do boxeador, por soco com a mão fechada, em que a cabeça se angula para a palma."
+   }
   ],
   "clinica": "Na base insere-se o extensor ulnar do carpo (face dorsomedial) e chega a tração do flexor ulnar do carpo pelo ligamento pisometacarpal; na margem medial do corpo insere-se o oponente do dedo mínimo. A fratura do colo do 5º metacarpal (fratura do boxeador) resulta de soco com o punho cerrado: a cabeça desvia para a palma e o nó do dedo desaparece. Deve-se verificar o desvio rotacional pedindo ao paciente que feche a mão."
  },

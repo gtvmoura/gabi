@@ -218,6 +218,23 @@
     "articulacoes": [
       "Com o frontal e o esfenoide — ossos do neurocrânio",
       "Com os ossos nasais, as maxilas, os lacrimais, os palatinos, as conchas nasais inferiores e o vômer"
+    ],
+    "acidentes": [
+      { "key": "Ala of crista galli", "pt": "Asa da crista etmoidal", "nota": "Pequenos prolongamentos pares da margem anterior da crista etmoidal que se articulam com o frontal e completam o forame cego." },
+      { "key": "Anterior ethmoidal cells", "pt": "Células etmoidais anteriores", "nota": "Grupo anterior dos seios etmoidais; drenam para o meato nasal médio através do infundíbulo etmoidal e do hiato semilunar." },
+      { "key": "Cribriform foramina", "pt": "Forames da lâmina cribriforme", "nota": "Numerosos orifícios de cada lado da crista etmoidal por onde os filamentos do nervo olfatório (NC I) passam da mucosa olfatória, no teto da cavidade nasal, para o bulbo olfatório." },
+      { "key": "Cribriform plate", "pt": "Lâmina cribriforme", "nota": "Lâmina horizontal encaixada na incisura etmoidal do frontal; forma a parte central do assoalho da fossa anterior do crânio e o teto da cavidade nasal. É fina e frágil: suas fraturas podem causar anosmia e saída de líquido cerebrospinal pelo nariz (rinoliquorreia)." },
+      { "key": "Crista galli", "pt": "Crista etmoidal (crista galli)", "nota": "Projeção triangular mediana que se ergue da lâmina cribriforme para dentro da cavidade do crânio; dá fixação à extremidade anterior da foice do cérebro." },
+      { "key": "Ethmoidal bulla", "pt": "Bula etmoidal", "nota": "Saliência arredondada na parede lateral do meato nasal médio, formada pelas células etmoidais médias; limita por cima o hiato semilunar." },
+      { "key": "Ethmoidal labyrinth", "pt": "Labirinto etmoidal", "nota": "Massa lateral par, suspensa da margem da lâmina cribriforme, formada por lâminas ósseas muito finas que delimitam as células etmoidais. Fica entre a órbita, lateralmente, e a parte superior da cavidade nasal, medialmente." },
+      { "key": "Middle ethmoidal cells", "pt": "Células etmoidais médias", "nota": "Abrem-se diretamente no meato nasal médio; são elas que formam a saliência da bula etmoidal." },
+      { "key": "Middle nasal concha", "pt": "Concha nasal média", "nota": "Lâmina curva da face medial do labirinto, maior que a superior. Abaixo dela fica o meato nasal médio, onde se abrem os seios frontal e maxilar e as células etmoidais anteriores e médias." },
+      { "key": "Orbital plate of ethmoid bone", "pt": "Lâmina orbital do etmoide", "nota": "Também chamada lâmina papirácea: face lateral do labirinto, muito fina, que forma a maior parte da parede medial da órbita. Articula-se com o frontal em cima, com a maxila e o processo orbital do palatino embaixo, com o lacrimal à frente e com o esfenoide atrás. Infecções das células etmoidais podem atravessá-la e atingir a órbita (celulite orbital)." },
+      { "key": "Perpendicular plate of ethmoid bone", "pt": "Lâmina perpendicular do etmoide", "nota": "Lâmina mediana que desce da lâmina cribriforme e forma a parte superior do septo nasal. Articula-se com a espinha nasal do frontal e os ossos nasais à frente, com a crista esfenoidal atrás, com o vômer embaixo e atrás e com a cartilagem do septo nasal embaixo e à frente." },
+      { "key": "Posterior ethmoidal cells", "pt": "Células etmoidais posteriores", "nota": "Grupo posterior dos seios etmoidais; abrem-se no meato nasal superior. Ficam próximas do canal óptico e do seio esfenoidal." },
+      { "key": "Semilunar hiatus", "pt": "Hiato semilunar", "nota": "Fenda curva no meato nasal médio, entre a bula etmoidal e a margem livre do processo uncinado. Leva ao infundíbulo etmoidal, para onde drenam o seio maxilar, as células etmoidais anteriores e, em geral, o seio frontal (pelo ducto frontonasal)." },
+      { "key": "Superior nasal concha", "pt": "Concha nasal superior", "nota": "Lâmina curva, pequena, da face medial do labirinto etmoidal. Abaixo dela fica o meato nasal superior, onde se abrem as células etmoidais posteriores; acima e atrás dela, o recesso esfenoetmoidal recebe a abertura do seio esfenoidal." },
+      { "key": "Uncinate process of ethmoid bone", "pt": "Processo uncinado do etmoide", "nota": "Lâmina curva em gancho que desce do labirinto, abaixo e à frente da bula etmoidal; articula-se com o processo etmoidal da concha nasal inferior e cobre parcialmente o hiato maxilar." }
     ]
   }
 ]

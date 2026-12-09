@@ -12,6 +12,14 @@
       "Costocondral — com a primeira cartilagem costal, que se une ao manúbrio por sincondrose (primeira articulação esternocostal)",
       "Relação com a clavícula pelo ligamento costoclavicular (sem articulação direta)"
     ],
+    "acidentes": [
+      { "key": "Groove for subclavian artery", "pt": "Sulco da artéria subclávia", "nota": "Sulco raso atrás do tubérculo do escaleno anterior, onde a artéria subclávia e o tronco inferior do plexo braquial (C8-T1) passam em contato com o osso, no intervalo entre os escalenos anterior e médio. Atrás dele insere-se o escaleno médio. É o local de compressão na síndrome do desfiladeiro torácico." },
+      { "key": "Groove for subclavian vein", "pt": "Sulco da veia subclávia", "nota": "Sulco raso à frente do tubérculo do escaleno anterior, por onde a veia subclávia passa à frente desse músculo, entre a clavícula e a primeira costela (espaço costoclavicular)." },
+      { "key": "Head of first rib", "pt": "Cabeça da primeira costela", "nota": "Pequena e arredondada, com uma única face articular para a fóvea costal completa do corpo de T1." },
+      { "key": "Neck of first rib", "pt": "Colo da primeira costela", "nota": "Arredondado, dirigido para trás e para fora. À sua frente passam o tronco simpático, a artéria intercostal suprema e o ramo anterior de T1; por isso tumores do ápice pulmonar (tumor de Pancoast) podem causar síndrome de Horner e dor no território de C8-T1." },
+      { "key": "Scalene tubercle", "pt": "Tubérculo do músculo escaleno anterior", "nota": "Pequena saliência na margem interna da face superior, entre os sulcos da veia e da artéria subclávias; inserção do músculo escaleno anterior." },
+      { "key": "Tubercle of first rib", "pt": "Tubérculo da primeira costela", "nota": "Largo e proeminente; articula-se com a fóvea costal do processo transverso de T1 (articulação costotransversária)." }
+    ],
     "palpacao": "A maior parte fica escondida atrás da clavícula. O corpo pode ser palpado no fundo da fossa supraclavicular maior, à frente da margem superior do trapézio e atrás da clavícula, pressionando-se para baixo e para dentro: sente-se uma resistência óssea firme, muitas vezes dolorosa. Sua mobilidade é avaliada pedindo-se inspiração profunda ou pelo teste de rotação e inclinação cervical (cervical rotation lateral flexion test).",
     "clinica": "Síndrome do desfiladeiro torácico: compressão do plexo braquial (principalmente tronco inferior) e/ou dos vasos subclávios no triângulo interescalênico, no espaço costoclavicular (entre a primeira costela e a clavícula) ou sob o peitoral menor. A primeira costela elevada (por hipertonia dos escalenos, padrão respiratório apical) ou uma costela cervical estreitam esses espaços; o tratamento conservador inclui reeducação postural e respiratória, alongamento dos escalenos e do peitoral menor e mobilização da primeira costela. Fratura da primeira costela é rara e indica trauma de alta energia (ou estresse em atletas de arremesso e remo). O tumor de Pancoast (ápice pulmonar) pode invadir a região, com dor no ombro, lesão de C8-T1 e síndrome de Horner."
   },
@@ -186,8 +194,11 @@
       "Sínfise manubriosternal — com o corpo do esterno"
     ],
     "acidentes": [
+      { "key": "Anterior surface of manubrium", "pt": "Face anterior do manúbrio", "nota": "Origem da cabeça esternal do músculo esternocleidomastóideo e de parte do peitoral maior." },
       { "key": "Clavicular notch", "pt": "Incisura clavicular", "nota": "Faceta oval, côncava, de cada lado da incisura jugular; articula-se com a extremidade esternal da clavícula (articulação esternoclavicular), palpável e visível como saliência na base do pescoço." },
-      { "key": "Manubrium of sternum", "pt": "Manúbrio do esterno", "nota": "Sua margem superior tem a incisura jugular (nível de T2-T3), referência para localizar a traqueia e as articulações esternoclaviculares." }
+      { "key": "Jugular notch", "pt": "Incisura jugular", "nota": "Recorte central da margem superior do manúbrio, entre as extremidades mediais das clavículas; palpável e visível na base do pescoço. Fixação do ligamento interclavicular. Logo acima dela palpa-se a traqueia, que deve estar na linha mediana." },
+      { "key": "Manubrium of sternum", "pt": "Manúbrio do esterno", "nota": "Sua margem superior tem a incisura jugular (nível de T2-T3), referência para localizar a traqueia e as articulações esternoclaviculares." },
+      { "key": "Posterior surface of manubrium", "pt": "Face posterior do manúbrio", "nota": "Origem dos músculos esterno-hióideo e esternotireóideo. Relaciona-se com o arco da aorta e seus ramos, as veias braquiocefálicas e, na criança, o timo." }
     ],
     "palpacao": "Palpe a incisura jugular, a depressão entre as duas clavículas; de cada lado sente-se a articulação esternoclavicular, cujo movimento é percebido ao elevar, deprimir, protrair e retrair o ombro. Descendo cerca de 5 cm pela linha mediana encontra-se a crista do ângulo do esterno.",
     "clinica": "A articulação esternoclavicular pode sofrer entorse e luxação; a luxação posterior é rara, mas grave, pela proximidade da traqueia e dos grandes vasos. Na inspiração, o manúbrio é elevado pelos escalenos (via primeira e segunda costelas) e pelo esternocleidomastóideo; o uso visível dessa musculatura em repouso indica aumento do trabalho respiratório."
@@ -205,7 +216,9 @@
       "Esternocostais 2 a 7 (pares) — com as cartilagens costais; sinoviais planas"
     ],
     "acidentes": [
+      { "key": "Anterior surface of body of sternum", "pt": "Face anterior do corpo do esterno", "nota": "Subcutânea, com até três cristas transversas que marcam a fusão das estérnebras; origem da parte esternocostal do músculo peitoral maior." },
       { "key": "Costal notches", "pt": "Incisuras costais", "nota": "Depressões nas margens laterais do esterno que recebem as cartilagens costais: a 1ª no manúbrio, a 2ª no ângulo do esterno (metade no manúbrio, metade no corpo), a 3ª à 6ª no corpo e a 7ª na junção do corpo com o processo xifoide. As articulações esternocostais 2 a 7 são sinoviais e podem ser fonte de dor (costocondrite)." },
+      { "key": "Posterior surface of body of sternum", "pt": "Face posterior do corpo do esterno", "nota": "Na parte inferior origina-se o músculo transverso do tórax, que se insere nas faces internas das cartilagens costais 2 a 6. Relaciona-se com o pericárdio e com as margens anteriores dos pulmões e pleuras." },
       { "key": "Sternal angle", "pt": "Ângulo do esterno", "nota": "Ângulo de Louis: crista transversal palpável na sínfise manubriosternal. Marca a segunda cartilagem costal (ponto de partida para contar costelas e espaços intercostais) e o plano que passa pelo disco T4-T5, onde estão a bifurcação da traqueia, o início e o fim do arco da aorta e o limite entre mediastino superior e inferior." },
       { "key": "Sternum", "pt": "Esterno", "nota": "Osso plano mediano da parede anterior do tórax, formado por manúbrio, corpo e processo xifoide. Subcutâneo e palpável em toda a extensão." }
     ],

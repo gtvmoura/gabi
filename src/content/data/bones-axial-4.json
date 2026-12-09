@@ -65,7 +65,18 @@
       "Gonfoses — com os dentes superiores"
     ],
     "acidentes": [
-      { "key": "Maxillary dental arch", "pt": "Arco dental maxilar (superior)", "nota": "Conjunto dos dentes superiores, implantados no processo alveolar: no adulto, 16 dentes. As raízes dos pré-molares e molares ficam muito próximas do assoalho do seio maxilar." }
+      { "key": "Alveolar process of maxilla", "pt": "Processo alveolar da maxila", "nota": "Margem inferior, em arco, com os alvéolos dos dentes superiores. Na face externa, na altura dos molares, origina-se o músculo bucinador. Após a perda dos dentes, o processo alveolar é reabsorvido." },
+      { "key": "Anterior nasal spine", "pt": "Espinha nasal anterior", "nota": "Projeção mediana pontiaguda na margem inferior da abertura piriforme, formada pelas duas maxilas; dá fixação à parte anterior da cartilagem do septo nasal." },
+      { "key": "Body of maxilla", "pt": "Corpo da maxila", "nota": "Parte central, oca, de forma piramidal, que contém o seio maxilar. Tem faces anterior, infratemporal, orbital (parte do assoalho da órbita) e nasal (parte da parede lateral da cavidade nasal)." },
+      { "key": "Canine fossa", "pt": "Fossa canina", "nota": "Depressão da face anterior, abaixo do forame infraorbital e lateral à saliência da raiz do canino; origem do músculo levantador do ângulo da boca." },
+      { "key": "Frontal process of maxilla", "pt": "Processo frontal da maxila", "nota": "Sobe ao lado do nariz, entre o osso nasal e o lacrimal, até o frontal. Sua crista lacrimal anterior limita à frente a fossa do saco lacrimal e dá fixação ao ligamento palpebral medial e a fibras da parte orbital do músculo orbicular do olho." },
+      { "key": "Incisive fossa", "pt": "Fossa incisiva", "nota": "Depressão na linha mediana do palato duro, logo atrás dos incisivos centrais, onde se abrem os canais incisivos. Por eles passam o nervo nasopalatino e ramos da artéria esfenopalatina." },
+      { "key": "Infra-orbital foramen", "pt": "Forame infraorbital", "nota": "Na face anterior, cerca de 1 cm abaixo da margem infraorbital. Dá saída ao nervo infraorbital (ramo do nervo maxilar, V2), que leva a sensibilidade da pálpebra inferior, da lateral do nariz e do lábio superior, e aos vasos infraorbitais." },
+      { "key": "Maxillary dental arch", "pt": "Arco dental maxilar (superior)", "nota": "Conjunto dos dentes superiores, implantados no processo alveolar: no adulto, 16 dentes. As raízes dos pré-molares e molares ficam muito próximas do assoalho do seio maxilar." },
+      { "key": "Maxillary sinus", "pt": "Seio maxilar", "nota": "O maior dos seios paranasais, no corpo da maxila. Abre-se no meato nasal médio pelo hiato semilunar; como o óstio fica no alto da parede medial, a drenagem por gravidade é ruim na posição ereta. As raízes dos molares superiores ficam próximas de seu assoalho, e infecções dentárias podem atingi-lo." },
+      { "key": "Maxillary tuberosity", "pt": "Túber da maxila", "nota": "Eminência arredondada na parte posterior do corpo, atrás do último molar. Dá origem a fibras da cabeça superficial do músculo pterigóideo medial; nela entram os nervos alveolares superiores posteriores." },
+      { "key": "Palatine process of maxilla", "pt": "Processo palatino da maxila", "nota": "Lâmina horizontal que, unida à do lado oposto na sutura palatina mediana, forma os dois terços anteriores do palato duro; atrás, articula-se com a lâmina horizontal do palatino. A falha de fusão dos processos palatinos origina a fenda palatina." },
+      { "key": "Zygomatic process of maxilla", "pt": "Processo zigomático da maxila", "nota": "Projeção lateral rugosa que se articula com o osso zigomático (sutura zigomaticomaxilar)." }
     ]
   },
   {
@@ -81,6 +92,15 @@
       "Com a asa maior do esfenoide — sutura esfenozigomática",
       "Com o temporal — sutura temporozigomática (arco zigomático)",
       "Com a maxila — sutura zigomaticomaxilar"
+    ],
+    "acidentes": [
+      { "key": "Frontal process of zygomatic bone", "pt": "Processo frontal do osso zigomático", "nota": "Sobe para formar a margem lateral da órbita e articula-se com o processo zigomático do frontal na sutura frontozigomática, palpável. Na sua margem posterior fixa-se a fáscia temporal." },
+      { "key": "Lateral surface of zygomatic bone", "pt": "Face lateral do osso zigomático", "nota": "Face convexa que forma a proeminência da bochecha (malar). Origem dos músculos zigomático maior e zigomático menor; nela se abre o forame zigomaticofacial." },
+      { "key": "Orbital eminence", "pt": "Eminência orbital", "nota": "Também chamada tubérculo de Whitnall: pequena elevação na face orbital do processo frontal, logo atrás da margem lateral da órbita. Fixação do ligamento palpebral lateral, do ligamento suspensor do bulbo do olho e do corno lateral da aponeurose do levantador da pálpebra superior." },
+      { "key": "Orbital surface of zygomatic bone", "pt": "Face orbital do osso zigomático", "nota": "Face côncava que forma a parte anterior da parede lateral e a parte lateral do assoalho da órbita; nela se abrem os forames zigomático-orbitais, por onde passa o nervo zigomático." },
+      { "key": "Temporal process of zygomatic bone", "pt": "Processo temporal do osso zigomático", "nota": "Dirige-se para trás e une-se ao processo zigomático do temporal, formando o arco zigomático. Da margem inferior do arco e do corpo do zigomático origina-se o músculo masseter." },
+      { "key": "Temporal surface of zygomatic bone", "pt": "Face temporal do osso zigomático", "nota": "Face posterior, côncava, que forma a parede anterior da fossa temporal; nela se abre o forame zigomaticotemporal." },
+      { "key": "Zygomaticofacial foramen", "pt": "Forame zigomaticofacial", "nota": "Pequeno orifício na face lateral; dá passagem ao nervo zigomaticofacial (ramo do nervo zigomático, de V2), sensitivo para a pele da proeminência da bochecha." }
     ]
   },
   {
@@ -104,6 +124,12 @@
     "descricao": "Lâmina fina, do tamanho aproximado de uma unha. Sua crista lacrimal posterior limita atrás a fossa do saco lacrimal, que se continua para baixo com o canal lacrimonasal, que se abre no meato nasal inferior.",
     "articulacoes": [
       "Com o frontal, o etmoide, a maxila e a concha nasal inferior"
+    ],
+    "acidentes": [
+      { "key": "Fossa for lacrimal sac", "pt": "Fossa do saco lacrimal", "nota": "Depressão na parte anterior da parede medial da órbita, entre a crista lacrimal anterior (maxila) e a crista lacrimal posterior (lacrimal); aloja o saco lacrimal e continua-se para baixo com o canal lacrimonasal." },
+      { "key": "Lacrimal groove", "pt": "Sulco lacrimal", "nota": "Sulco vertical à frente da crista lacrimal posterior; com o sulco do processo frontal da maxila, forma a fossa do saco lacrimal." },
+      { "key": "Lacrimal hamulus", "pt": "Hâmulo lacrimal", "nota": "Pequeno gancho na extremidade inferior da crista lacrimal posterior que se curva para a frente e se articula com a maxila, completando a abertura superior do canal lacrimonasal." },
+      { "key": "Posterior lacrimal crest", "pt": "Crista lacrimal posterior", "nota": "Crista vertical na face orbital que limita atrás a fossa do saco lacrimal; origem da parte lacrimal do músculo orbicular do olho, que passa atrás do saco lacrimal." }
     ]
   },
   {
@@ -115,6 +141,16 @@
     "descricao": "A lâmina horizontal une-se à do lado oposto e ao processo palatino da maxila; em sua margem posterior fixa-se a aponeurose do palato mole. Junto a ela abre-se o forame palatino maior (nervo e vasos palatinos maiores). A lâmina perpendicular sobe até a órbita, onde termina no processo orbital, e limita medialmente a fossa pterigopalatina. O processo piramidal encaixa-se entre as lâminas do processo pterigoide do esfenoide.",
     "articulacoes": [
       "Com o palatino oposto, a maxila, o esfenoide, o etmoide, a concha nasal inferior e o vômer"
+    ],
+    "acidentes": [
+      { "key": "Greater palatine foramen", "pt": "Forame palatino maior", "nota": "No ângulo posterolateral do palato duro, entre a lâmina horizontal e a maxila, medial ao 3º molar superior; dá passagem ao nervo palatino maior e aos vasos palatinos maiores, que seguem para a frente no palato duro." },
+      { "key": "Horizontal plate of palatine bone", "pt": "Lâmina horizontal do palatino", "nota": "Une-se à do lado oposto e ao processo palatino da maxila, formando o terço posterior do palato duro. Sua margem posterior, livre, dá fixação à aponeurose palatina, base do palato mole." },
+      { "key": "Lesser palatine foramina", "pt": "Forames palatinos menores", "nota": "Pequenos orifícios no processo piramidal, atrás do forame palatino maior; dão passagem aos nervos e vasos palatinos menores, que vão para o palato mole e a tonsila palatina." },
+      { "key": "Orbital process of palatine bone", "pt": "Processo orbital do palatino", "nota": "Pequeno processo na extremidade superior da lâmina perpendicular; forma uma pequena parte posterior do assoalho da órbita." },
+      { "key": "Perpendicular plate of palatine bone", "pt": "Lâmina perpendicular do palatino", "nota": "Forma a parte posterior da parede lateral da cavidade nasal e limita medialmente a fossa pterigopalatina. Na face nasal, a crista conchal articula-se com a concha nasal inferior e a crista etmoidal, com a concha nasal média." },
+      { "key": "Posterior nasal spine", "pt": "Espinha nasal posterior", "nota": "Projeção mediana na margem posterior do palato duro, formada pelas duas lâminas horizontais; origem do músculo da úvula." },
+      { "key": "Pyramidal process of palatine bone", "pt": "Processo piramidal do palatino", "nota": "Projeta-se para trás e para fora, na junção das duas lâminas, e encaixa-se na incisura pterigóidea do esfenoide; dá origem a fibras do músculo pterigóideo medial." },
+      { "key": "Sphenopalatine notch", "pt": "Incisura esfenopalatina", "nota": "Recorte entre os processos orbital e esfenoidal; fechado em cima pelo corpo do esfenoide, forma o forame esfenopalatino, que comunica a fossa pterigopalatina com a cavidade nasal e dá passagem à artéria esfenopalatina e aos nervos nasopalatino e nasais posteriores superiores." }
     ]
   },
   {
@@ -139,6 +175,12 @@
     "descricao": "Diferentemente das conchas nasais superior e média, que pertencem ao etmoide, a concha inferior é um osso próprio. Abaixo dela fica o meato nasal inferior, onde se abre o canal lacrimonasal. A hipertrofia de sua mucosa é causa comum de obstrução nasal e de respiração oral.",
     "articulacoes": [
       "Com a maxila, o palatino, o lacrimal e o etmoide"
+    ],
+    "acidentes": [
+      { "key": "Ethmoidal process of inferior nasal concha", "pt": "Processo etmoidal da concha nasal inferior", "nota": "Projeção posterior da margem superior que sobe para se articular com o processo uncinado do etmoide, atravessando o hiato maxilar." },
+      { "key": "Inferior nasal meatus", "pt": "Meato nasal inferior", "nota": "Espaço sob a concha nasal inferior, entre ela e o assoalho da cavidade nasal; em sua parte anterior abre-se o ducto lacrimonasal, por onde as lágrimas chegam ao nariz." },
+      { "key": "Lacrimal process of inferior nasal concha", "pt": "Processo lacrimal da concha nasal inferior", "nota": "Projeção anterior da margem superior que se articula com o osso lacrimal e com as margens do sulco lacrimal da maxila, completando a parede medial do canal lacrimonasal." },
+      { "key": "Maxillary process of inferior nasal concha", "pt": "Processo maxilar da concha nasal inferior", "nota": "Lâmina que se curva para baixo e para fora a partir da margem superior e se articula com a maxila, fechando parcialmente o hiato maxilar." }
     ]
   },
   {

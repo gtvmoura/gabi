@@ -444,6 +444,38 @@
   "articulacoes": [
    "Femoropatelar — face articular da patela com a face patelar do fêmur (parte da articulação do joelho)"
   ],
+  "acidentes": [
+   {
+    "key": "Anterior surface of patella",
+    "pt": "Face anterior da patela",
+    "nota": "Convexa, rugosa e subcutânea; fibras superficiais do tendão do quadríceps passam sobre ela e continuam-se no ligamento da patela. É separada da pele pela bolsa subcutânea pré-patelar, que inflama com o apoio prolongado sobre os joelhos."
+   },
+   {
+    "key": "Apex of patella",
+    "pt": "Ápice da patela",
+    "nota": "Extremidade inferior, pontiaguda, de onde parte o ligamento da patela. Com o joelho estendido, fica aproximadamente na altura da interlinha articular. É o local habitual da tendinopatia patelar (joelho do saltador) e, no adolescente, da doença de Sinding-Larsen-Johansson."
+   },
+   {
+    "key": "Articular surface of patella",
+    "pt": "Face articular da patela",
+    "nota": "Face posterior, recoberta pela cartilagem mais espessa do corpo e dividida por uma crista vertical em faceta lateral (maior) e faceta medial, com uma pequena faceta ímpar junto à margem medial. Articula-se com a face patelar do fêmur; é a sede da condromalácia e da dor femoropatelar."
+   },
+   {
+    "key": "Base of patella",
+    "pt": "Base da patela",
+    "nota": "Margem superior, larga e espessa; recebe o tendão do quadríceps, com o reto femoral nas fibras superficiais e o vasto intermédio nas profundas."
+   },
+   {
+    "key": "Lateral border of patella",
+    "pt": "Margem lateral da patela",
+    "nota": "Recebe fibras do vasto lateral e o retináculo lateral da patela, reforçado por fibras do trato iliotibial; sua tensão excessiva favorece a inclinação e o deslocamento lateral da patela."
+   },
+   {
+    "key": "Medial border of patella",
+    "pt": "Margem medial da patela",
+    "nota": "Recebe as fibras oblíquas do vasto medial, o retináculo medial da patela e o ligamento patelofemoral medial (nos dois terços superiores), principais restrições ao deslocamento lateral da patela."
+   }
+  ],
   "palpacao": "Com o paciente em decúbito dorsal, joelho estendido e quadríceps relaxado, a patela é palpada em todo o contorno: base, margens medial e lateral e ápice. Nessa posição, avalia-se a mobilidade passiva em sentido medial, lateral, superior e inferior e a inclinação. O ápice fica aproximadamente na altura da interlinha articular do joelho. Deslocando a patela para um lado, palpa-se parte das facetas articulares por baixo da margem. O ligamento da patela é sentido entre o ápice e a tuberosidade da tíbia. A compressão da patela contra o fêmur com contração do quadríceps reproduz a dor femoropatelar.",
   "clinica": "A dor femoropatelar (dor anterior no joelho) é uma das queixas musculoesqueléticas mais comuns, sobretudo em mulheres jovens e corredores: piora ao subir e descer escadas, ao agachar e ao ficar muito tempo sentado. Relaciona-se a sobrecarga e a alterações do controle do quadril e do joelho (valgo dinâmico), e o tratamento baseia-se em exercícios para quadríceps e para os músculos do quadril, além do ajuste da carga. Condromalácia é o amolecimento da cartilagem patelar.\n\nA luxação da patela é quase sempre lateral e ocorre com o joelho em leve flexão e valgo, com rotação; é mais comum em adolescentes, em pessoas com tróclea rasa, patela alta ou ângulo Q aumentado, e rompe o ligamento patelofemoral medial. A fratura da patela resulta de queda direta sobre o joelho ou de contração violenta do quadríceps (fratura transversal, com afastamento dos fragmentos e perda da extensão ativa). A patela bipartida é uma variação (núcleo de ossificação acessório, em geral superolateral) que não deve ser confundida com fratura. A bursite pré-patelar acomete quem trabalha ajoelhado, e a tendinopatia patelar (joelho do saltador) causa dor no ápice."
  },

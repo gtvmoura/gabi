@@ -7,7 +7,7 @@ import { articulacoes, ligamentos, nervos } from '../content';
 import { Confete } from './Extras';
 import { CASOS } from '../content/casos';
 import { ART_NOME, MOV_NOME, infoDe, motores, musculos, nomePt, ossos, resolver, roteiros, structsDoMusculo, testes, type Musculo } from '../content';
-import { MACRO, macroDe, type MacroRegiao } from '../lib/regioes';
+import { MACRO, macroDe, subDe, subPorId, subsDe, todoDe, type MacroRegiao } from '../lib/regioes';
 import { sample, shuffle } from '../lib/text';
 import { proximo, revisar, type Nota } from '../lib/srs';
 import { Icon } from './icons';
@@ -26,12 +26,14 @@ const MODOS: { id: Modo; nome: string; desc: string }[] = [
 
 interface Questao { tipo: Exclude<Modo, 'misto'>; prompt: string; sub?: string; opcoes?: string[]; certa?: number; alvo: string; alvos?: number[]; explica?: string }
 
-function poolMusculos(reg: MacroRegiao | 'todas'): Musculo[] {
+function poolMusculos(reg: MacroRegiao | 'todas', sub: string | null = null): Musculo[] {
   const m = rt.m!;
+  if (sub) return [...musculos.values()].filter((mu) => resolver(mu.key, m).length && subDe(mu.key, m) === sub);
   return [...musculos.values()].filter((mu) => resolver(mu.key, m).length && (reg === 'todas' || macroDe(mu.key, m) === reg) && (reg !== 'todas' || macroDe(mu.key, m) !== 'cabeca' || !!mu.palpacao));
 }
-function poolOssos(reg: MacroRegiao | 'todas'): string[] {
+function poolOssos(reg: MacroRegiao | 'todas', sub: string | null = null): string[] {
   const m = rt.m!;
+  if (sub) return [];   // recorte muscular: nada de perguntas sobre ossos
   return [...ossos.keys()].filter((k) => m.byKey.has(k) && (reg === 'todas' || macroDe(k, m) === reg) && !/tooth|incisor|canine|premolar|cartilage|Incus|Malleus|Stapes/i.test(k));
 }
 const opc = (certa: string, outras: string[]): { opcoes: string[]; certa: number } => {
@@ -39,9 +41,12 @@ const opc = (certa: string, outras: string[]): { opcoes: string[]; certa: number
   return { opcoes: o, certa: o.indexOf(certa) };
 };
 
-function gerar(modo: Modo, reg: MacroRegiao | 'todas', n: number): Questao[] {
+function gerar(modo: Modo, reg: MacroRegiao | 'todas', n: number, sub: string | null = null): Questao[] {
   const m = rt.m!;
-  const mus = poolMusculos(reg), bones = poolOssos(reg);
+  const mus = poolMusculos(reg, sub), bones = poolOssos(reg, sub);
+  // sub-regiões pequenas: se faltarem alternativas, completa com os músculos da grande região
+  const ampla = sub ? poolMusculos(reg) : mus;
+  const comFolga = <T,>(f: (l: Musculo[]) => T[]): T[] => { const o = f(mus); return new Set(o).size >= 3 ? o : f(ampla); };
   const tipos: Exclude<Modo, 'misto'>[] = modo === 'misto' ? ['identificar', 'localizar', 'inervacao', 'origem', 'acao', 'identificar', 'inervacao', 'origem'] : [modo];
   const out: Questao[] = [];
   const usados = new Set<string>();
@@ -63,7 +68,7 @@ function gerar(modo: Modo, reg: MacroRegiao | 'todas', n: number): Questao[] {
       usados.add(tipo + key);
     } else if (tipo === 'inervacao') {
       if (!mu.inervacao?.nervo || usados.has(tipo + mu.key)) continue;
-      const outros = mus.map((x) => x.inervacao?.nervo ?? '').filter((x) => x.split(' ').slice(0, 2).join(' ') !== mu.inervacao!.nervo.split(' ').slice(0, 2).join(' '));
+      const outros = comFolga((l) => l.map((x) => x.inervacao?.nervo ?? '').filter((x) => x.split(' ').slice(0, 2).join(' ') !== mu.inervacao!.nervo.split(' ').slice(0, 2).join(' ')));
       if (new Set(outros).size < 3) continue;
       out.push({ tipo, prompt: `Qual é a inervação do ${mu.pt.replace(/^M/, 'm')}?`, alvo: mu.key, alvos: structsDoMusculo(mu, m), explica: mu.inervacao.raizes ? `Raízes: ${mu.inervacao.raizes}` : undefined, ...opc(mu.inervacao.nervo, outros) });
       usados.add(tipo + mu.key);
@@ -71,14 +76,14 @@ function gerar(modo: Modo, reg: MacroRegiao | 'todas', n: number): Questao[] {
       const campo = Math.random() < 0.5 ? 'origem' : 'insercao';
       const txt = mu[campo];
       if (!txt || usados.has(tipo + campo + mu.key)) continue;
-      out.push({ tipo, prompt: `Qual músculo tem ${campo === 'origem' ? 'origem' : 'inserção'} em:`, sub: txt, alvo: mu.key, alvos: structsDoMusculo(mu, m), ...opc(mu.pt, mus.filter((x) => x[campo] !== txt).map((x) => x.pt)) });
+      out.push({ tipo, prompt: `Qual músculo tem ${campo === 'origem' ? 'origem' : 'inserção'} em:`, sub: txt, alvo: mu.key, alvos: structsDoMusculo(mu, m), ...opc(mu.pt, comFolga((l) => l.filter((x) => x[campo] !== txt).map((x) => x.pt))) });
       usados.add(tipo + campo + mu.key);
     } else {
       const a = (mu.acoes ?? []).filter((x) => x.papel === 'primario' && !['outro', 'estabilizacao', 'expressao'].includes(x.mov));
       const ac = a[Math.floor(Math.random() * a.length)];
       if (!ac || usados.has(tipo + ac.art + ac.mov)) continue;
       const fazem = new Set(motores(ac.art, ac.mov).map((x) => x.m.key));
-      const outros = mus.filter((x) => !fazem.has(x.key)).map((x) => x.pt);
+      const outros = comFolga((l) => l.filter((x) => !fazem.has(x.key)).map((x) => x.pt));
       if (outros.length < 3) continue;
       out.push({ tipo, prompt: `Qual destes é motor primário de ${(MOV_NOME[ac.mov] ?? ac.mov).toLowerCase()} — ${(ART_NOME[ac.art] ?? ac.art).toLowerCase()}?`, alvo: mu.key, alvos: structsDoMusculo(mu, m), explica: ac.nota, ...opc(mu.pt, outros) });
       usados.add(tipo + ac.art + ac.mov);
@@ -92,6 +97,8 @@ function Quiz({ onExit, auto }: { onExit: () => void; auto?: number }) {
   const { mimo } = usePerfil();
   const [modo, setModo] = useState<Modo>('misto');
   const [reg, setReg] = useState<MacroRegiao | 'todas'>('todas');
+  const [sub, setSub] = useState<string | null>(null);
+  const subs = useMemo(() => (reg !== 'todas' ? subsDe(reg, m) : []), [reg]);
   const [qs, setQs] = useState<Questao[] | null>(() => (auto ? gerar('misto', 'todas', auto * 2).filter((q) => q.tipo !== 'localizar').slice(0, auto) : null));
   const [i, setI] = useState(0);
   const [resp, setResp] = useState<number | null>(null);   // índice escolhido, ou -1/-2 para localizar (errou/acertou)
@@ -137,16 +144,17 @@ function Quiz({ onExit, auto }: { onExit: () => void; auto?: number }) {
   };
 
   useEffect(() => {
-    if (fim && qs && !salvo.current) { salvo.current = true; limpar(); st.patchProg((p) => ({ quiz: [...p.quiz, { t: Date.now(), modo, regiao: reg, total: qs.length, certos }].slice(-200), ...(auto ? { desafio: hoje() } : {}) })); }
+    if (fim && qs && !salvo.current) { salvo.current = true; limpar(); st.patchProg((p) => ({ quiz: [...p.quiz, { t: Date.now(), modo, regiao: sub ?? reg, total: qs.length, certos }].slice(-200), ...(auto ? { desafio: hoje() } : {}) })); }
   }, [fim]);
 
   if (!qs) return (
     <>
       <div className="phead"><button className="iconbtn" onClick={onExit} aria-label="Voltar"><Icon n="voltar" /></button><div className="ttl"><h2>Quiz</h2><div className="sub">10 perguntas por rodada</div></div></div>
       <div className="pbody">
-        <div className="sec"><h3>Região</h3><div className="subtabs" style={{ flexWrap: 'wrap' }}><button className={reg === 'todas' ? 'on' : ''} onClick={() => setReg('todas')}>Corpo todo</button>{MACRO.map((r) => <button key={r.id} className={reg === r.id ? 'on' : ''} onClick={() => setReg(r.id)}>{r.nome}</button>)}</div></div>
+        <div className="sec"><h3>Região</h3><div className="subtabs" style={{ flexWrap: 'wrap' }}><button className={reg === 'todas' ? 'on' : ''} onClick={() => { setReg('todas'); setSub(null); }}>Corpo todo</button>{MACRO.map((r) => <button key={r.id} className={reg === r.id ? 'on' : ''} onClick={() => { setReg(r.id); setSub(null); }}>{r.nome}</button>)}</div></div>
+        {subs.length > 0 && reg !== 'todas' && <div className="sec"><h3>Parte do músculo</h3><div className="subtabs" style={{ flexWrap: 'wrap' }} role="group" aria-label="Recorte da região muscular"><button className={!sub ? 'on' : ''} onClick={() => setSub(null)}>{todoDe(reg)}</button>{subs.map((x) => <button key={x.id} className={sub === x.id ? 'on' : ''} onClick={() => setSub(x.id)} aria-label={`${x.nome}, ${x.n} músculos`}>{x.nome} · {x.n}</button>)}</div>{sub && <div className="small muted" style={{ marginTop: 6 }}>Só perguntas sobre músculos desta parte.</div>}</div>}
         <div className="sec"><h3>Tipo de pergunta</h3><div className="list">{MODOS.map((x) => <button key={x.id} className={'row' + (modo === x.id ? ' on' : '')} onClick={() => setModo(x.id)}><div className="main"><div className="t">{x.nome}</div><div className="d">{x.desc}</div></div>{modo === x.id && <Icon n="check" size={17} />}</button>)}</div></div>
-        <button className="btn primary block" onClick={() => { const g = gerar(modo, reg, 10); if (!g.length) { st.say('Não há perguntas para essa combinação.'); return; } salvo.current = false; setCertos(0); setErradas([]); setI(0); setQs(g); }}>Começar</button>
+        <button className="btn primary block" onClick={() => { const g = gerar(modo, reg, 10, sub); if (!g.length) { st.say('Não há perguntas para essa combinação.'); return; } salvo.current = false; setCertos(0); setErradas([]); setI(0); setQs(g); }}>Começar</button>
       </div>
     </>
   );
@@ -156,7 +164,7 @@ function Quiz({ onExit, auto }: { onExit: () => void; auto?: number }) {
     return (
       <>
         {pct >= 90 && <Confete />}
-        <div className="phead"><div className="ttl"><h2>{auto ? 'Desafio do dia' : 'Resultado'}</h2><div className="sub">{MODOS.find((x) => x.id === modo)?.nome}</div></div></div>
+        <div className="phead"><div className="ttl"><h2>{auto ? 'Desafio do dia' : 'Resultado'}</h2><div className="sub">{MODOS.find((x) => x.id === modo)?.nome}{sub ? ` · ${subPorId(sub)?.nome}` : ''}</div></div></div>
         <div className="pbody">
           <div className="stat center"><div className="n">{certos} / {qs.length}</div><div className="l">{pct >= 90 ? 'Perfeito! Você arrasou.' + mimo : pct >= 70 ? 'Muito bem! Está quase lá.' : pct >= 50 ? 'Bom começo — revise os erros abaixo.' : 'Faz parte. Revise com calma e tente de novo.'}</div><div className="bar" style={{ marginTop: 10 }}><i style={{ width: pct + '%' }} /></div></div>
           {erradas.length > 0 && <div className="sec"><h3>Para revisar</h3><div className="list">{erradas.map((e, k) => <button key={k} className="row" onClick={() => abrirChave(e.alvo)}><div className="main"><div className="t">{nomePt(e.alvo, m)}</div><div className="d clamp2">{e.prompt} {e.sub ?? ''}</div></div><Icon n="seta" size={16} /></button>)}</div></div>}
