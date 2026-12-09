@@ -112,7 +112,7 @@ export function Acerte({ onExit }: { onExit: () => void }) {
   const [melhorSeq, setMelhorSeq] = useState(0);
   const [tempo, setTempo] = useState(60);
   const [erradas, setErradas] = useState<Alvo[]>([]);
-  useTroca(fase === 'jogo' ? q : fase);
+  useTroca(fase === 'jogo' ? q : fase, { rolarSempre: true });   // a pergunta (às vezes um texto longo) precisa aparecer inteira, também no celular
   const usados = useRef(new Set<string>());
   const lista = useRef<Alvo[]>([]);
   const camadas = useRef<Record<LayerId, LayerState> | null>(null);
@@ -223,7 +223,7 @@ export function Acerte({ onExit }: { onExit: () => void }) {
       <div className="pbody">
         <div className="sec"><h3>O que treinar</h3><div className="list">{CATS.map((c) => <button key={c.id} className={'row compact' + (cat === c.id ? ' on' : '')} onClick={() => { setCat(c.id); setSub(null); setOsso(null); setBusca(''); if (!c.tocar) setModo('nomear'); }}><div className="main"><div className="t">{c.nome}</div><div className="d">{c.desc}</div></div>{cat === c.id && <Icon n="check" size={17} />}</button>)}</div></div>
         {(cat === 'ossos' || cat === 'musculos' || cat === 'acidentes' || cat === 'ligamentos') && <div className="sec"><h3>Região</h3><div className="subtabs" style={{ flexWrap: 'wrap' }}><button className={reg === 'todas' ? 'on' : ''} onClick={() => { setReg('todas'); setSub(null); setOsso(null); }}>Corpo todo</button>{MACRO.map((r) => <button key={r.id} className={reg === r.id ? 'on' : ''} onClick={() => { setReg(r.id); setSub(null); setOsso(null); }}>{r.nome}</button>)}</div></div>}
-        {subs.length > 0 && reg !== 'todas' && <div className="sec"><h3>Parte do músculo</h3><div className="subtabs" style={{ flexWrap: 'wrap' }} role="group" aria-label="Recorte da região muscular"><button className={!sub ? 'on' : ''} onClick={() => setSub(null)}>{todoDe(reg)}</button>{subs.map((x) => <button key={x.id} className={sub === x.id ? 'on' : ''} onClick={() => setSub(x.id)} aria-label={`${x.nome}, ${x.n} músculos`}>{x.nome} · {x.n}</button>)}</div></div>}
+        {subs.length > 0 && reg !== 'todas' && <div className="sec"><h3>Região específica</h3><div className="subtabs" style={{ flexWrap: 'wrap' }} role="group" aria-label="Recorte da região muscular"><button className={!sub ? 'on' : ''} onClick={() => setSub(null)}>{todoDe(reg)}</button>{subs.map((x) => <button key={x.id} className={sub === x.id ? 'on' : ''} onClick={() => setSub(x.id)} aria-label={`${x.nome}, ${x.n} músculos`}>{x.nome} · {x.n}</button>)}</div></div>}
         {cat === 'acidentes' && <div className="sec"><h3>Osso específico</h3>
           <input className="field" type="search" inputMode="search" placeholder="Buscar osso (ex.: etmoide, úmero)" aria-label="Buscar osso pelo nome" value={busca} onChange={(e) => setBusca(e.target.value)} style={{ height: 46, marginBottom: 8 }} />
           <div className="list" role="listbox" aria-label="Ossos com acidentes ósseos" style={{ maxHeight: 'min(46vh, 330px)', overflowY: 'auto', overscrollBehavior: 'contain' }}>

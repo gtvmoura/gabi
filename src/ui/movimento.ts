@@ -15,18 +15,19 @@ const corpoVisivel = (): HTMLElement | null => [...document.querySelectorAll<HTM
  * volta ao topo (o React reaproveita o mesmo nó e a rolagem antiga ficava) e o conteúdo novo entra com um fade curto,
  * só de opacidade. Não roda na montagem nem bloqueia toque.
  */
-export function useTroca(chave: unknown): void {
+export function useTroca(chave: unknown, opts?: { rolarSempre?: boolean }): void {
   const { gabi } = usePerfil();
   const antes = useRef(chave);
   useLayoutEffect(() => {
     if (antes.current === chave) return;
     antes.current = chave;
-    if (gabi || chave == null) return;
+    if (chave == null || (gabi && !opts?.rolarSempre)) return;
     const corpo = corpoVisivel();
     if (!corpo) return;
     corpo.scrollTop = 0;
+    if (gabi) return;   // no tema original só a rolagem volta ao topo; nada de animação
     for (const el of [corpo, corpo.previousElementSibling?.querySelector('.ttl')]) el?.animate?.([{ opacity: 0 }, { opacity: 1 }], { duration: 140, easing: EASE_OUT });
-  }, [chave, gabi]);
+  }, [chave, gabi, opts?.rolarSempre]);
 }
 
 /**
