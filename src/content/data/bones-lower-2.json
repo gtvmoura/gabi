@@ -193,6 +193,21 @@
   ],
   "acidentes": [
    {
+    "key": "Anterior articular surface of navicular bone",
+    "pt": "Face articular anterior do navicular",
+    "nota": "Convexa, dividida em três facetas para os cuneiformes medial, intermédio e lateral (articulação cuneonavicular)."
+   },
+   {
+    "key": "Dorsal surface of navicular bone",
+    "pt": "Face dorsal do navicular",
+    "nota": "Convexa e rugosa, palpável no dorso do pé, à frente da cabeça do tálus. Seu terço central é a região menos irrigada do osso e o local típico das fraturas por estresse do navicular, comuns em corredores e saltadores."
+   },
+   {
+    "key": "Posterior articular surface of navicular bone",
+    "pt": "Face articular posterior do navicular",
+    "nota": "Côncava e oval; recebe a cabeça do tálus na articulação talonavicular, parte da talocalcaneonavicular e da articulação transversa do tarso (de Chopart)."
+   },
+   {
     "key": "Tuberosity of navicular bone",
     "pt": "Tuberosidade do navicular",
     "nota": "Saliência medial e plantar; inserção principal do tendão do tibial posterior. É a proeminência óssea mais evidente da margem medial do pé, cerca de 2,5 cm à frente e abaixo do maléolo medial. Quando há um ossículo acessório (navicular acessório), a região fica mais saliente e pode doer pelo atrito com o calçado e pela tração do tibial posterior."
@@ -216,9 +231,24 @@
   ],
   "acidentes": [
    {
+    "key": "Anterior articular surface of cuboid bone",
+    "pt": "Face articular anterior do cuboide",
+    "nota": "Dividida em duas facetas, para as bases do 4º e do 5º metatarsais. Essas articulações tarsometatarsais são as mais móveis da articulação de Lisfranc e permitem a acomodação da margem lateral do pé ao solo."
+   },
+   {
     "key": "Groove for tendon of fibularis longus muscle of cuboid bone",
     "pt": "Sulco do tendão do músculo fibular longo",
     "nota": "Sulco oblíquo na face plantar, à frente da tuberosidade, por onde o tendão do fibular longo se dirige à parte medial da planta. Nesse ponto o tendão costuma conter um osso sesamoide ou uma fibrocartilagem."
+   },
+   {
+    "key": "Medial articular surface of cuboid bone",
+    "pt": "Face articular medial do cuboide",
+    "nota": "Articula-se com o cuneiforme lateral e, às vezes, com o navicular."
+   },
+   {
+    "key": "Posterior articular surface of cuboid bone",
+    "pt": "Face articular posterior do cuboide",
+    "nota": "Em forma de sela; articula-se com a face anterior do calcâneo (articulação calcaneocubóidea, a parte lateral da articulação transversa do tarso)."
    },
    {
     "key": "Tuberosity of cuboid bone",
@@ -239,6 +269,33 @@
    "Cuneonavicular — com o navicular (atrás)",
    "Tarsometatarsal — com a base do 1º metatarsal (à frente) e, por pequena faceta, com a do 2º",
    "Intercuneiforme — com o cuneiforme intermédio (lateralmente)"
+  ],
+  "acidentes": [
+   {
+    "key": "Distal articular surface of medial cuneiform bone",
+    "pt": "Face articular distal do cuneiforme medial",
+    "nota": "Em forma de rim; articula-se com a base do 1º metatarsal, formando a articulação tarsometatarsal do primeiro raio."
+   },
+   {
+    "key": "Lateral surface of medial cuneiform bone",
+    "pt": "Face lateral do cuneiforme medial",
+    "nota": "Articula-se com o cuneiforme intermédio e, por uma pequena faceta, com a base do 2º metatarsal. Dela parte o ligamento de Lisfranc, que vai até a base do 2º metatarsal e é o principal estabilizador da articulação tarsometatarsal; sua lesão caracteriza a lesão de Lisfranc."
+   },
+   {
+    "key": "Medial surface of medial cuneiform bone",
+    "pt": "Face medial do cuneiforme medial",
+    "nota": "Subcutânea, na margem medial do pé. Na sua parte inferior e na base do 1º metatarsal insere-se o tendão do tibial anterior, que pode ser seguido até aqui pela palpação com o pé em dorsiflexão e inversão."
+   },
+   {
+    "key": "Plantar surface of medial cuneiform bone",
+    "pt": "Face plantar do cuneiforme medial",
+    "nota": "Rugosa; recebe o tendão do fibular longo (no lado lateral, junto à base do 1º metatarsal) e uma expansão do tendão do tibial posterior."
+   },
+   {
+    "key": "Posterior articular surface of medial cuneiform bone",
+    "pt": "Face articular posterior do cuneiforme medial",
+    "nota": "Levemente côncava; articula-se com a faceta medial da face anterior do navicular."
+   }
   ],
   "clinica": "Na face medial e plantar insere-se o tibial anterior e, na face plantar lateral, o fibular longo; os dois também alcançam a base do 1º metatarsal e formam um estribo sob o mediopé; o tibial posterior envia uma expansão. Do cuneiforme medial parte o ligamento de Lisfranc para a base do 2º metatarsal, cuja ruptura caracteriza a lesão de Lisfranc. Palpável na margem medial do pé, entre a tuberosidade do navicular e a base do 1º metatarsal; o tendão do tibial anterior conduz até ele."
  },
@@ -281,8 +338,28 @@
   ],
   "acidentes": [
    {
+    "key": "Base of first metatarsal bone",
+    "pt": "Base do 1º metatarsal",
+    "nota": "Articula-se com o cuneiforme medial. Na face medial e inferior insere-se parte do tendão do tibial anterior."
+   },
+   {
+    "key": "Body of first metatarsal bone",
+    "pt": "Corpo do 1º metatarsal",
+    "nota": "O mais curto e o mais espesso dos metatarsais, adaptado à carga que recebe na fase de impulsão da marcha. Da face lateral origina-se a cabeça medial do primeiro interósseo dorsal."
+   },
+   {
     "key": "First metatarsal bone",
     "pt": "1º metatarsal"
+   },
+   {
+    "key": "Head of first metatarsal bone",
+    "pt": "Cabeça do 1º metatarsal",
+    "nota": "Articula-se com a falange proximal do hálux; na face plantar tem dois sulcos para os ossos sesamoides, que ficam nos tendões do flexor curto do hálux. No hálux valgo, a cabeça desvia-se medialmente e forma a saliência do joanete."
+   },
+   {
+    "key": "Tuberosity of first metatarsal bone",
+    "pt": "Tuberosidade do 1º metatarsal",
+    "nota": "Saliência na face plantar e lateral da base; inserção do tendão do fibular longo, que atravessa a planta do pé desde o cuboide."
    }
   ],
   "clinica": "Na base inserem-se o tibial anterior (face medial) e o fibular longo (face plantar lateral). No hálux valgo, o 1º metatarsal desvia-se medialmente (varo) e o hálux lateralmente; a cabeça forma a saliência medial (joanete) e os sesamoides deslocam-se lateralmente. A artrose da metatarsofalângica (hálux rígido) limita a extensão do hálux, necessária na fase final do apoio. A hipermobilidade do primeiro raio transfere carga para o 2º metatarsal."
@@ -356,8 +433,28 @@
   ],
   "acidentes": [
    {
+    "key": "Base of fifth metatarsal bone",
+    "pt": "Base do 5º metatarsal",
+    "nota": "Articula-se com o cuboide e com a base do 4º metatarsal. Na face dorsal insere-se o fibular terceiro; da face plantar origina-se o flexor curto do dedo mínimo."
+   },
+   {
+    "key": "Body of fifth metatarsal bone",
+    "pt": "Corpo do 5º metatarsal",
+    "nota": "Da face medial originam-se o terceiro interósseo plantar e parte do quarto interósseo dorsal. A fratura de Jones ocorre na junção da base com o corpo, região pouco irrigada, com tendência a retardo de consolidação."
+   },
+   {
     "key": "Fifth metatarsal bone",
     "pt": "5º metatarsal"
+   },
+   {
+    "key": "Head of fifth metatarsal bone",
+    "pt": "Cabeça do 5º metatarsal",
+    "nota": "Articula-se com a falange proximal do 5º dedo. Sua proeminência lateral pode formar o joanete do 5º dedo (joanete do alfaiate)."
+   },
+   {
+    "key": "Tuberosity of fifth metatarsal bone",
+    "pt": "Tuberosidade do 5º metatarsal",
+    "nota": "Saliência lateral da base, palpável no meio da margem lateral do pé. Inserção do fibular curto e fixação da faixa lateral da aponeurose plantar. Sofre fratura por avulsão nas entorses em inversão; a dor à palpação da base do 5º metatarsal é um dos critérios de Ottawa para radiografia do pé."
    }
   ],
   "clinica": "Na tuberosidade insere-se o fibular curto e, no dorso da base, o fibular terceiro; a faixa lateral da aponeurose plantar também se fixa na tuberosidade. Na entorse em inversão pode ocorrer fratura por avulsão da tuberosidade, que em geral consolida bem. Já a fratura na transição entre a base e o corpo (fratura de Jones) e as fraturas por estresse da parte proximal do corpo ficam em zona de irrigação pobre e têm maior risco de retardo de consolidação. Dor à palpação da base do 5º metatarsal é um dos critérios de Ottawa para radiografar o pé. A saliência lateral da cabeça é o joanete do alfaiate."

@@ -1,6 +1,6 @@
 import type { Indexed } from '../data/manifest';
 import { groupChain } from '../data/manifest';
-import { resolver } from '../content';
+import { musculos, resolver } from '../content';
 
 export type MacroRegiao = 'ms' | 'mi' | 'tronco' | 'cabeca';
 export const MACRO: { id: MacroRegiao; nome: string }[] = [
@@ -24,6 +24,56 @@ export function macroDe(key: string, m: Indexed): MacroRegiao | null {
   cache.set(key, out);
   return out;
 }
+
+/** Sub-região muscular: um recorte da grande região (ex.: antebraço dentro de membro superior).
+ *  Um músculo pertence à sub-região se a sua chave bate em `chaves` (tem prioridade) ou se a cadeia
+ *  de grupos do modelo (a mesma usada em `macroDe`) bate em `re`. Cada músculo cai em no máximo uma. */
+export interface SubRegiao { id: string; macro: MacroRegiao; nome: string; re: RegExp; chaves?: RegExp }
+export const SUBREGIOES: SubRegiao[] = [
+  { id: 'ombro', macro: 'ms', nome: 'Ombro e cintura escapular', re: /Scapulohumeral/i, chaves: /^(Pectoralis (major|minor) muscle|Serratus anterior muscle|Subclavius muscle|Trapezius muscle|Latissimus dorsi muscle|Levator scapulae|Rhomboid (major|minor) muscle)$/i },
+  { id: 'braco', macro: 'ms', nome: 'Braço', re: /compartment of arm/i },
+  { id: 'antebraco-ant', macro: 'ms', nome: 'Antebraço anterior', re: /anterior compartment of forearm/i },
+  { id: 'antebraco-post', macro: 'ms', nome: 'Antebraço posterior', re: /posterior compartment of forearm/i },
+  { id: 'mao', macro: 'ms', nome: 'Mão', re: /Muscles of hand/i },
+  { id: 'gluteos', macro: 'mi', nome: 'Glúteos', re: /gluteal muscles/i },
+  { id: 'coxa-ant', macro: 'mi', nome: 'Coxa anterior', re: /Anterior compartment of thigh/i, chaves: /^Iliopsoas muscle$/i },
+  { id: 'coxa-medpost', macro: 'mi', nome: 'Coxa medial e posterior', re: /(Medial|Posterior) compartment of thigh/i },
+  { id: 'perna-antlat', macro: 'mi', nome: 'Perna anterior e lateral', re: /(Anterior|Lateral) compartment of leg/i },
+  { id: 'perna-post', macro: 'mi', nome: 'Perna posterior', re: /Posterior compartment of leg/i },
+  { id: 'pe', macro: 'mi', nome: 'Pé', re: /Muscles of foot/i },
+  { id: 'torax', macro: 'tronco', nome: 'Tórax', re: /Muscles of thorax|Thoracic part of muscular/i },
+  { id: 'abdome', macro: 'tronco', nome: 'Abdome', re: /Muscles of abdomen/i },
+  { id: 'dorso', macro: 'tronco', nome: 'Dorso profundo', re: /Erector|Transversospinal|Suboccipital|Epaxial|Spinotransversales|Interspinales/i, chaves: /^Intertransversarii/i },
+  { id: 'pescoco', macro: 'cabeca', nome: 'Pescoço', re: /Muscles of neck/i },
+  { id: 'face', macro: 'cabeca', nome: 'Face (mímica)', re: /Facial muscles|Epicranius/i },
+  { id: 'mastigacao', macro: 'cabeca', nome: 'Mastigação', re: /Masticatory/i },
+];
+const subCache = new Map<string, string | null>();
+/** Sub-região muscular de uma chave (ou null). Não altera `macroDe`: o peitoral maior, por exemplo,
+ *  continua "tronco" ali, mas aqui entra em "Ombro e cintura escapular". */
+export function subDe(key: string, m: Indexed): string | null {
+  if (subCache.has(key)) return subCache.get(key)!;
+  let out: string | null = null;
+  const si = resolver(key, m)[0];
+  if (si !== undefined) {
+    out = SUBREGIOES.find((s) => s.chaves?.test(key))?.id ?? null;
+    if (!out) {
+      const chain = groupChain(m, m.structs[si].g).join(' | ');
+      out = SUBREGIOES.find((s) => s.re.test(chain))?.id ?? null;
+    }
+  }
+  subCache.set(key, out);
+  return out;
+}
+export const subPorId = (id: string | null | undefined): SubRegiao | undefined => (id ? SUBREGIOES.find((s) => s.id === id) : undefined);
+/** Sub-regiões de uma grande região que têm ao menos 4 músculos com estrutura 3D (com a contagem real). */
+export function subsDe(macro: MacroRegiao, m: Indexed): (SubRegiao & { n: number })[] {
+  const conta = new Map<string, number>();
+  for (const k of musculos.keys()) { const s = subDe(k, m); if (s) conta.set(s, (conta.get(s) ?? 0) + 1); }
+  return SUBREGIOES.filter((s) => s.macro === macro && (conta.get(s.id) ?? 0) >= 4).map((s) => ({ ...s, n: conta.get(s.id)! }));
+}
+/** Rótulo "Todo o …" (com a concordância certa) para a opção que não recorta a grande região. */
+export const todoDe = (macro: MacroRegiao): string => macro === 'cabeca' ? 'Toda a cabeça e pescoço' : `Todo o ${MACRO.find((r) => r.id === macro)!.nome.toLowerCase()}`;
 
 /** Regiões "de consultório": caixas no espaço do modelo (metros; y para cima, |x| = distância da linha média). */
 export interface Regiao { id: string; nome: string; desc: string; box: [number, number, number, number]; view?: 'anterior' | 'posterior' }
