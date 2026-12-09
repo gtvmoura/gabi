@@ -28,7 +28,7 @@
    },
    {
     "key": "Radial articular surface of scaphoid bone",
-    "pt": "Face articular para o rádio (escafoide)",
+    "pt": "Face articular do escafoide para o rádio",
     "nota": "Face proximal, convexa, que se articula com a fossa do escafoide na face articular carpal do rádio (articulação radiocarpal)."
    },
    {
@@ -125,7 +125,7 @@
   "acidentes": [
    {
     "key": "Distal articular surface of trapezium bone",
-    "pt": "Face articular selar do trapézio",
+    "pt": "Face articular distal do trapézio",
     "nota": "Face distal em forma de sela que se articula com a base do 1º metacarpal (articulação carpometacarpal do polegar), permitindo flexão, extensão, abdução, adução e oposição. É a sede da rizartrose (osteoartrite da base do polegar)."
    },
    {
@@ -221,7 +221,7 @@
   "acidentes": [
    {
     "key": "Capitate articular surface of hamate bone",
-    "pt": "Face articular para o capitato (hamato)",
+    "pt": "Face articular do hamato para o capitato",
     "nota": "Articula-se com o capitato, ao qual o hamato se une por ligamentos fortes."
    },
    {
@@ -236,7 +236,7 @@
    },
    {
     "key": "Triquetral articular surface of hamate bone",
-    "pt": "Face articular para o piramidal (hamato)",
+    "pt": "Face articular do hamato para o piramidal",
     "nota": "Superfície alongada, proximal e medial, que se articula com o piramidal; a extremidade proximal do hamato muitas vezes toca também o semilunar."
    }
   ],
@@ -257,7 +257,7 @@
    {
     "key": "Base of first metacarpal bone",
     "pt": "Base do 1º metacarpal",
-    "nota": "Face articular em sela que se articula com o trapézio (carpometacarpal do polegar). No lado lateral da base insere-se o abdutor longo do polegar. A fratura-luxação intra-articular da base é a fratura de Bennett, em que o fragmento distal é deslocado pela tração desse músculo."
+    "nota": "Face articular em sela que se articula com o trapézio (carpometacarpal do polegar). A fratura-luxação intra-articular da base é a fratura de Bennett: um pequeno fragmento medial (palmar-ulnar) permanece preso ao trapézio, enquanto o restante do metacarpal é tracionado proximal e lateralmente pelo abdutor longo do polegar."
    },
    {
     "key": "Body of first metacarpal bone",
@@ -267,12 +267,12 @@
    {
     "key": "Head of first metacarpal bone",
     "pt": "Cabeça do 1º metacarpal",
-    "nota": "Articula-se com a falange proximal do polegar (metacarpofalângica). No seu lado medial fixa-se o ligamento colateral ulnar, cuja lesão é o polegar do esquiador."
+    "nota": "Articula-se com a falange proximal do polegar (metacarpofalângica). No seu lado medial fixa-se o ligamento colateral ulnar, cuja lesão é o polegar do esquiador. Na face palmar da cabeça apoiam-se dois ossos sesamoides, nos tendões do flexor curto do polegar (lateral) e do adutor do polegar (medial)."
    },
    {
-    "key": "Sesamoid bones of thumb",
-    "pt": "Ossos sesamoides do polegar",
-    "nota": "Dois pequenos ossos na face palmar da articulação metacarpofalângica do polegar, sobre a cabeça do 1º metacarpal; ficam nos tendões do flexor curto do polegar (lateral) e do adutor do polegar (medial)."
+    "key": "Tubercle of base of first metacarpal bone",
+    "pt": "Tubérculo da base do 1º metacarpal",
+    "nota": "Pequena saliência no lado lateral (radial) da base; inserção do tendão do abdutor longo do polegar, palpável na margem anterior da tabaqueira anatômica."
    }
   ],
   "clinica": "Na base insere-se o abdutor longo do polegar; na margem lateral do corpo, o oponente do polegar; da margem medial origina-se parte do 1º interósseo dorsal. A fratura de Bennett é uma fratura-luxação intra-articular da base: um pequeno fragmento medial permanece preso ao trapézio enquanto o restante do metacarpal é tracionado proximal e lateralmente pelo abdutor longo do polegar. A fratura de Rolando é a forma cominutiva. Ambas comprometem a pinça e a oposição se a superfície articular não for restaurada."

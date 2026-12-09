@@ -70,7 +70,7 @@
       { "key": "Body of maxilla", "pt": "Corpo da maxila", "nota": "Parte central, oca, de forma piramidal, que contém o seio maxilar. Tem faces anterior, infratemporal, orbital (parte do assoalho da órbita) e nasal (parte da parede lateral da cavidade nasal)." },
       { "key": "Canine fossa", "pt": "Fossa canina", "nota": "Depressão da face anterior, abaixo do forame infraorbital e lateral à saliência da raiz do canino; origem do músculo levantador do ângulo da boca." },
       { "key": "Frontal process of maxilla", "pt": "Processo frontal da maxila", "nota": "Sobe ao lado do nariz, entre o osso nasal e o lacrimal, até o frontal. Sua crista lacrimal anterior limita à frente a fossa do saco lacrimal e dá fixação ao ligamento palpebral medial e a fibras da parte orbital do músculo orbicular do olho." },
-      { "key": "Incisive fossa", "pt": "Fossa incisiva", "nota": "Depressão na linha mediana do palato duro, logo atrás dos incisivos centrais, onde se abrem os canais incisivos. Por eles passam o nervo nasopalatino e ramos da artéria esfenopalatina." },
+      { "key": "Incisive fossa", "pt": "Fossa incisiva", "nota": "Depressão na linha mediana do palato duro, logo atrás dos incisivos centrais, onde se abrem os canais incisivos. Por eles passam o nervo nasopalatino e o ramo terminal da artéria palatina maior, que se anastomosa com o ramo septal da artéria esfenopalatina." },
       { "key": "Infra-orbital foramen", "pt": "Forame infraorbital", "nota": "Na face anterior, cerca de 1 cm abaixo da margem infraorbital. Dá saída ao nervo infraorbital (ramo do nervo maxilar, V2), que leva a sensibilidade da pálpebra inferior, da lateral do nariz e do lábio superior, e aos vasos infraorbitais." },
       { "key": "Maxillary dental arch", "pt": "Arco dental maxilar (superior)", "nota": "Conjunto dos dentes superiores, implantados no processo alveolar: no adulto, 16 dentes. As raízes dos pré-molares e molares ficam muito próximas do assoalho do seio maxilar." },
       { "key": "Maxillary sinus", "pt": "Seio maxilar", "nota": "O maior dos seios paranasais, no corpo da maxila. Abre-se no meato nasal médio pelo hiato semilunar; como o óstio fica no alto da parede medial, a drenagem por gravidade é ruim na posição ereta. As raízes dos molares superiores ficam próximas de seu assoalho, e infecções dentárias podem atingi-lo." },
@@ -97,7 +97,7 @@
       { "key": "Frontal process of zygomatic bone", "pt": "Processo frontal do osso zigomático", "nota": "Sobe para formar a margem lateral da órbita e articula-se com o processo zigomático do frontal na sutura frontozigomática, palpável. Na sua margem posterior fixa-se a fáscia temporal." },
       { "key": "Lateral surface of zygomatic bone", "pt": "Face lateral do osso zigomático", "nota": "Face convexa que forma a proeminência da bochecha (malar). Origem dos músculos zigomático maior e zigomático menor; nela se abre o forame zigomaticofacial." },
       { "key": "Orbital eminence", "pt": "Eminência orbital", "nota": "Também chamada tubérculo de Whitnall: pequena elevação na face orbital do processo frontal, logo atrás da margem lateral da órbita. Fixação do ligamento palpebral lateral, do ligamento suspensor do bulbo do olho e do corno lateral da aponeurose do levantador da pálpebra superior." },
-      { "key": "Orbital surface of zygomatic bone", "pt": "Face orbital do osso zigomático", "nota": "Face côncava que forma a parte anterior da parede lateral e a parte lateral do assoalho da órbita; nela se abrem os forames zigomático-orbitais, por onde passa o nervo zigomático." },
+      { "key": "Orbital surface of zygomatic bone", "pt": "Face orbital do osso zigomático", "nota": "Face côncava que forma a parte anterior da parede lateral e a parte lateral do assoalho da órbita; nela se abrem os forames zigomático-orbitais, por onde passam os ramos do nervo zigomático (zigomaticofacial e zigomaticotemporal)." },
       { "key": "Temporal process of zygomatic bone", "pt": "Processo temporal do osso zigomático", "nota": "Dirige-se para trás e une-se ao processo zigomático do temporal, formando o arco zigomático. Da margem inferior do arco e do corpo do zigomático origina-se o músculo masseter." },
       { "key": "Temporal surface of zygomatic bone", "pt": "Face temporal do osso zigomático", "nota": "Face posterior, côncava, que forma a parede anterior da fossa temporal; nela se abre o forame zigomaticotemporal." },
       { "key": "Zygomaticofacial foramen", "pt": "Forame zigomaticofacial", "nota": "Pequeno orifício na face lateral; dá passagem ao nervo zigomaticofacial (ramo do nervo zigomático, de V2), sensitivo para a pele da proeminência da bochecha." }
@@ -171,16 +171,16 @@
     "latim": "Concha nasalis inferior",
     "tipo": "irregular",
     "sinonimos": ["corneto inferior"],
-    "resumo": "Osso par, independente, em forma de lâmina enrolada, preso à parede lateral da cavidade nasal. Coberto por mucosa muito vascularizada, aquece, umedece e filtra o ar inspirado.",
+    "resumo": "Osso par, independente, em forma de lâmina enrolada, preso à parede lateral da cavidade nasal. Coberto por mucosa muito vascularizada, aquece, umedece e filtra o ar inspirado. Sob a concha fica o meato nasal inferior, em cuja parte anterior se abre o ducto lacrimonasal.",
     "descricao": "Diferentemente das conchas nasais superior e média, que pertencem ao etmoide, a concha inferior é um osso próprio. Abaixo dela fica o meato nasal inferior, onde se abre o canal lacrimonasal. A hipertrofia de sua mucosa é causa comum de obstrução nasal e de respiração oral.",
     "articulacoes": [
       "Com a maxila, o palatino, o lacrimal e o etmoide"
     ],
     "acidentes": [
       { "key": "Ethmoidal process of inferior nasal concha", "pt": "Processo etmoidal da concha nasal inferior", "nota": "Projeção posterior da margem superior que sobe para se articular com o processo uncinado do etmoide, atravessando o hiato maxilar." },
-      { "key": "Inferior nasal meatus", "pt": "Meato nasal inferior", "nota": "Espaço sob a concha nasal inferior, entre ela e o assoalho da cavidade nasal; em sua parte anterior abre-se o ducto lacrimonasal, por onde as lágrimas chegam ao nariz." },
       { "key": "Lacrimal process of inferior nasal concha", "pt": "Processo lacrimal da concha nasal inferior", "nota": "Projeção anterior da margem superior que se articula com o osso lacrimal e com as margens do sulco lacrimal da maxila, completando a parede medial do canal lacrimonasal." },
-      { "key": "Maxillary process of inferior nasal concha", "pt": "Processo maxilar da concha nasal inferior", "nota": "Lâmina que se curva para baixo e para fora a partir da margem superior e se articula com a maxila, fechando parcialmente o hiato maxilar." }
+      { "key": "Maxillary process of inferior nasal concha", "pt": "Processo maxilar da concha nasal inferior", "nota": "Lâmina que se curva para baixo e para fora a partir da margem superior e se articula com a maxila, fechando parcialmente o hiato maxilar." },
+      { "key": "Superior border of inferior nasal concha", "pt": "Margem superior da concha nasal inferior", "nota": "Margem fina e irregular, presa à parede lateral da cavidade nasal: à frente articula-se com a crista conchal da maxila e atrás com a crista conchal do palatino. Dela partem os processos lacrimal, maxilar e etmoidal." }
     ]
   },
   {
